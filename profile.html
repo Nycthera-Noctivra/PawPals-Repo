@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Profil | PawPals</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/logo.png" type="image/png">
+</head>
+
+<body>
+    <header class="header">
+        <div class="inner">
+            <div class="brand">
+                <div class="logo">
+                    <img src="assets/logo.png" alt="PawPals" style="width:100%;height:100%;object-fit:cover">
+                </div>
+                <div>
+                    <h1>PawPals</h1>
+                    <small>Profil</small>
+                </div>
+            </div>
+            <nav class="nav">
+                <button class="btn" onclick="location.href='index.html'">Beranda</button>
+                <button id="logoutBtn" class="btn">Logout</button>
+            </nav>
+        </div> <!-- .inner -->
+    </header>
+
+    <main class="container">
+        <main class="container">
+            <div class="card" style="padding:20px">
+                <div class="profile">
+                    <div class="avatar">🐾</div>
+                    <div>
+                        <h2 id="userName">Pengguna</h2>
+                        <div id="userEmail" class="muted">email@contoh.com</div>
+                    </div>
+                </div>
+        
+                <hr style="margin:18px 0">
+        
+                <h3>Favorit Saya 🐱</h3>
+                <div id="favList" class="fav-list"></div>
+            </div>
+        </main>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-left">
+                <img src="assets/logo.png" alt="PawPals" class="footer-logo">
+                <span>© 2025 PawPals</span>
+            </div>
+            <div class="footer-right">
+                <a href="https://instagram.com/" target="_blank">Instagram</a>
+                <a href="https://facebook.com/" target="_blank">Facebook</a>
+                <a href="mailto:kucing@pawpals.id">Email</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="profile.js"></script>
+    </body>
+    
+    </html>

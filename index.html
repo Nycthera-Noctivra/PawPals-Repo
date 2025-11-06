@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>PawPals</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/logo.png" type="image/png">
+</head>
+<body>
+  <header class="header">
+    <div class="inner">
+      <div class="brand">
+        <div class="logo">
+          <img src="assets/logo.png" alt="PawPals" style="width:100%;height:100%;object-fit:cover">
+        </div>
+        <div>
+          <h1>PawPals</h1>
+          <small>Komunitas Pecinta Kucing</small>
+        </div>
+      </div>
+      <nav class="nav">
+        <!-- replaced in JS -->
+        <a href="login.html" class="btn">Masuk</a>
+        <button id="btn-add" class="btn">Pasang Iklan</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="card hero-left">
+        <h2>Temukan teman berbulu — Beli atau Adopsi dekatmu</h2>
+        <p>Cari berdasarkan ras, umur, lokasi, atau status. Aman & nyaman untuk komunitas pecinta kucing.</p>
+
+        <div class="searchbar">
+          <input id="q" class="input" placeholder="Cari (nama, ras, lokasi) ...">
+          <select id="statusFilter" class="input">
+            <option value="">Semua Status</option>
+            <option value="for_sale">Dijual</option>
+            <option value="for_adoption">Untuk Diadopsi</option>
+          </select>
+          <button id="btn-search" class="btn">Cari</button>
+        </div>
+
+        <div style="margin-top:12px;color:#6b6f76;font-size:14px">Tips: klik kartu untuk lihat detail. Login untuk pasang iklan.</div>
+      </div>
+
+      <aside class="card hero-right">
+        <h3 style="margin-top:0">Filter Cepat</h3>
+        <div class="filters">
+          <div class="row">
+            <select id="breedFilter" class="input">
+              <option value="">Semua Ras</option>
+              <option>Persian</option>
+              <option>Siamese</option>
+              <option>Domestic Shorthair</option>
+              <option>Maine Coon</option>
+            </select>
+            <select id="ageFilter" class="input">
+              <option value="">Umur</option>
+              <option value="kitten">Kitten (&lt;1 tahun)</option>
+              <option value="young">Young (1-3)</option>
+              <option value="adult">Adult (&gt;3)</option>
+            </select>
+          </div>
+          <div class="row">
+            <select id="sortBy" class="input">
+              <option value="new">Terbaru</option>
+              <option value="price_asc">Harga: Murah → Mahal</option>
+              <option value="price_desc">Harga: Mahal → Murah</option>
+            </select>
+          </div>
+          <div style="margin-top:8px">
+            <strong>Favorit:</strong> <span id="fav-count">0</span>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section style="margin-top:10px">
+      <h2 style="margin:10px 0">Katalog Kucing</h2>
+      <div id="catalog" class="grid"></div>
+    </section>
+  </main>
+
+  <!-- modal -->
+  <div id="modal" class="modal-backdrop">
+    <div class="modal">
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <img src="assets/logo.png" alt="PawPals" class="footer-logo">
+        <span>© 2025 PawPals</span>
+      </div>
+      <div class="footer-right">
+        <a href="https://instagram.com/" target="_blank">Instagram</a>
+        <a href="https://facebook.com/" target="_blank">Facebook</a>
+        <a href="mailto:kucing@pawpals.id">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
